@@ -1,6 +1,6 @@
 {
   "name": "winelevate-mcp",
-  "version": "1.1.0",
+  "version": "2.1.0",
   "description": "Windows Elevation MCP Server to bypass EPERM and EBUSY errors with path normalization",
   "license": "MIT",
   "main": "index.js",
